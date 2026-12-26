@@ -10,6 +10,8 @@ export const mainWindowConfig = {
     nodeIntegration: true,
     contextIsolation: false,
   },
+  frame: false,
+  resizable: false,
 };
 
 export const DEV_URL = process.env.DEV_URL;
