@@ -1,5 +1,7 @@
+import MainApp from "./Layout/MainApp";
+
 function App() {
-  return <h1>hello, Electron!</h1>;
+  return <MainApp />;
 }
 
 export default App;
